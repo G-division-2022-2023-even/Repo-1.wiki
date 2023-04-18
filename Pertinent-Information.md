@@ -19,5 +19,7 @@ Cartesian robots have an overhead structure that controls the motion in the hori
 Cylindrical robots use a 3-D coordinate system with a preferred reference axis and relative distance from it to determine point position. The distance to a selected reference positioning and the relative axes direction, and the distance to the axis vertical from a designated reference plane are often used to specify the point location.
 ### Polar coordinate robots:
 Polar/Spherical robots are robot configurations with a combined linear joint and two rotary joints, with an arm connected to a robotic base and a twisting joint. Also known as spherical robots, the axes create a spherical work envelope and a polar coordinate system.
+### Jointed arm robot:
+Robot arm with rotary joints is known as articulated robot arm. In the robotics universe, these joints are referred to as axes. These robots are typically driven by servo motors and can be as essential as a two-axis configuration or as complex as ten or more axes.
 
 
